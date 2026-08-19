@@ -1,0 +1,8 @@
+*** REPLACE THIS ENTIRE FILE WITH THE API KEY FROM CANVAS ***
+
+To obtain an API KEY:
+* Log into Canvas. (Note: If you are using the test environment -- and you SHOULD until you feel confident with this -- you need to log into https://nsc.test.instructure.com.)
+* Click "Account -> Settings" from the top-left corner of the screen.
+* Scroll down to "Approved Integrations" and select "+ New Access Token".
+* Type anything you want into "Purpose" and select an expiration date about a week from today. (This is for security purposes.) Then select "Generate Token."
+* A window called "Access Token Details" will pop up. Look for the long string of text next to "Token" and copy that entire string into this file. You should overwrite all of the instructions here so that it's just that text string.

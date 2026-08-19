@@ -1,0 +1,7 @@
+*** REPLACE THIS ENTIRE FILE WITH THE CANVAS COURSE ID***
+
+To get the course ID:
+* Log into Canvas. (Note: If you are using the test environment -- and you SHOULD until you feel confident with this -- you need to log into https://nsc.test.instructure.com.)
+* Navigate to the course you are working on.
+* The URL should look something like nsc.test.instructure.com/courses/123456. The course ID is the number at the end of the URL.
+* Copy that course ID into this file. You should overwrite all of the instructions here so that it's just that single number.
