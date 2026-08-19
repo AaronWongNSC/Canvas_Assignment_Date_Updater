@@ -22,11 +22,11 @@ with open(f'{course.id}-assignments.csv', 'r') as in_file:
         lock_time = row[6]
 
         ## Set midnight times for non-existent times
-        if unlock_time == None:
+        if unlock_time == '':
             unlock_time = '23:59'
-        if due_time == None:
+        if due_time == '':
             due_time = '23:59'
-        if lock_time == None:
+        if lock_time == '':
             lock_time = '23:59'
 
         ## Create z_time objects
@@ -56,3 +56,10 @@ with open(f'{course.id}-assignments.csv', 'r') as in_file:
             }
         )
         print(f'"{assignment.name}" updated')
+
+## Get Updated Assignments 
+assignments = paginated_to_dict(course.get_assignments())
+
+## Dump assignment data to local JSON file
+with open(f'{course.id}-assignments.json', 'w') as out_file:
+    out_file.write(json.dumps(assignments, indent=4))
